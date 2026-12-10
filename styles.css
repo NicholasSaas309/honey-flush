@@ -164,3 +164,6 @@ body{font-family:var(--sans)}
 .formula-visual img{animation:floatY 7s ease-in-out infinite;will-change:transform}
 .facts-preview img{animation:floatY 7.5s ease-in-out infinite;will-change:transform}
 @media(prefers-reduced-motion:reduce){.hero-product img,.formula-visual img,.facts-preview img{animation:none}}
+
+/* Grid de videos ajustado para 2 videos (centralizado) */
+@media(min-width:851px){.video-grid{grid-template-columns:repeat(2,1fr);max-width:760px}}
